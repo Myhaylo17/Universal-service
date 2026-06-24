@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Універсальна Майстерня — ремонт електросамокатів, моноколіс, гіроскутерів · Дніпро</title>
+  <meta name="description" content="Ремонт електросамокатів, моноколіс та гіроскутерів у Дніпрі. Заміна акумулятора та двигуна, ремонт електрики й механіки. Безкоштовна діагностика, гарантія на роботи." />
+  <meta name="theme-color" content="#0B0F14" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Універсальна Майстерня · Ремонт електротранспорту в Дніпрі" />
+  <meta property="og:description" content="Заміна акумулятора та двигуна, ремонт електрики й механіки. Безкоштовна діагностика, гарантія на роботи." />
+  <meta property="og:type" content="website" />
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;700;800&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===================== NAV ===================== -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a class="brand" href="#top" aria-label="Універсальна Майстерня — на початок">
+        <svg class="brand__mark" viewBox="0 0 100 100" aria-hidden="true">
+          <circle cx="50" cy="50" r="44" fill="none" stroke="var(--teal)" stroke-width="3"
+                  stroke-dasharray="46 18" stroke-linecap="round" transform="rotate(-12 50 50)"/>
+          <circle cx="50" cy="50" r="31" fill="none" stroke="var(--orange)" stroke-width="4"/>
+          <text x="50" y="50" class="brand__mono">УМ</text>
+        </svg>
+        <span class="brand__text">
+          <span class="brand__name" data-ua="Універсальна" data-ru="Универсальная">Універсальна</span>
+          <span class="brand__sub" data-ua="Майстерня" data-ru="Мастерская">Майстерня</span>
+        </span>
+      </a>
+
+      <nav class="nav__links" id="navLinks" aria-label="Головне меню">
+        <a href="#services" data-ua="Послуги" data-ru="Услуги">Послуги</a>
+        <a href="#why" data-ua="Чому ми" data-ru="Почему мы">Чому ми</a>
+        <a href="#about" data-ua="Про нас" data-ru="О нас">Про нас</a>
+        <a href="#contacts" data-ua="Контакти" data-ru="Контакты">Контакти</a>
+      </nav>
+
+      <div class="nav__actions">
+        <div class="lang" role="group" aria-label="Мова сайту / Язык сайта">
+          <button type="button" class="lang__btn is-active" data-lang="uk">UA</button>
+          <button type="button" class="lang__btn" data-lang="ru">RU</button>
+        </div>
+        <a class="btn btn--primary nav__cta" href="tel:+380971122112">
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><path d="M6.6 10.8a14 14 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11 11 0 003.4.55 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11 11 0 00.55 3.4 1 1 0 01-.25 1z"/></svg>
+          <span data-ua="Подзвонити" data-ru="Позвонить">Подзвонити</span>
+        </a>
+        <button type="button" class="nav__burger" id="burger" aria-label="Відкрити меню" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__copy reveal">
+          <p class="eyebrow" data-ua="Ремонт електротранспорту · Дніпро" data-ru="Ремонт электротранспорта · Днепр">Ремонт електротранспорту · Дніпро</p>
+          <h1 class="hero__title">
+            <span data-ua="Універсальна" data-ru="Универсальная">Універсальна</span>
+            <span class="hero__title-accent" data-ua="Майстерня" data-ru="Мастерская">Майстерня</span>
+          </h1>
+          <p class="hero__lead" data-ua="Повертаємо потужність і швидкість електросамокатам, моноколесам та гіроскутерам. Чесно, з гарантією та без прихованих доплат."
+             data-ru="Возвращаем мощность и скорость электросамокатам, моноколёсам и гироскутерам. Честно, с гарантией и без скрытых доплат.">
+            Повертаємо потужність і швидкість електросамокатам, моноколесам та гіроскутерам. Чесно, з гарантією та без прихованих доплат.
+          </p>
+
+          <div class="hero__cta">
+            <a class="btn btn--primary" href="tel:+380971122112">
+              <svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><path d="M6.6 10.8a14 14 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11 11 0 003.4.55 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11 11 0 00.55 3.4 1 1 0 01-.25 1z"/></svg>
+              <span data-ua="Подзвонити майстру" data-ru="Позвонить мастеру">Подзвонити майстру</span>
+            </a>
+            <a class="btn btn--ghost" href="https://t.me/+380971122112" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><path d="M21.9 4.3 2.9 11.6c-1 .4-1 1.7.1 2l4.7 1.5 1.8 5.6c.3.8 1.2.9 1.7.3l2.6-2.6 4.8 3.5c.7.5 1.6.1 1.8-.7L23.8 5.6c.2-1-.8-1.7-1.9-1.3zM9.7 14.4l8.4-5.2c.2-.1.4.1.2.3l-6.9 6.3-.3 3z"/></svg>
+              <span data-ua="Написати в Telegram" data-ru="Написать в Telegram">Написати в Telegram</span>
+            </a>
+          </div>
+
+          <ul class="hero__chips">
+            <li data-ua="Безкоштовна діагностика" data-ru="Бесплатная диагностика">Безкоштовна діагностика</li>
+            <li data-ua="Гарантія на роботи" data-ru="Гарантия на работы">Гарантія на роботи</li>
+            <li data-ua="Чесні ціни" data-ru="Честные цены">Чесні ціни</li>
+          </ul>
+        </div>
+
+        <div class="hero__art reveal" aria-hidden="true">
+          <svg class="emblem" viewBox="0 0 320 320">
+            <g class="emblem__ring">
+              <circle cx="160" cy="160" r="138" fill="none" stroke="var(--teal)" stroke-width="4"
+                      stroke-dasharray="150 46" stroke-linecap="round"/>
+              <circle cx="160" cy="160" r="120" fill="none" stroke="var(--teal-dim)" stroke-width="2"
+                      stroke-dasharray="6 20"/>
+            </g>
+            <g class="emblem__ticks">
+              <line x1="160" y1="14" x2="160" y2="30" />
+              <line x1="160" y1="290" x2="160" y2="306" />
+              <line x1="14" y1="160" x2="30" y2="160" />
+              <line x1="290" y1="160" x2="306" y2="160" />
+            </g>
+            <circle cx="160" cy="160" r="96" fill="rgba(232,114,7,.06)" stroke="var(--orange)" stroke-width="7"/>
+            <text x="160" y="162" class="emblem__mono">УМ</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== TRUST STRIP ===================== -->
+    <section class="strip" aria-label="Переваги">
+      <div class="container strip__row">
+        <div class="strip__item">
+          <span class="strip__ico">✓</span>
+          <span data-ua="Безкоштовна діагностика та консультація" data-ru="Бесплатная диагностика и консультация">Безкоштовна діагностика та консультація</span>
+        </div>
+        <div class="strip__item">
+          <span class="strip__ico">✓</span>
+          <span data-ua="Гарантія якості на всі роботи" data-ru="Гарантия качества на все работы">Гарантія якості на всі роботи</span>
+        </div>
+        <div class="strip__item">
+          <span class="strip__ico">✓</span>
+          <span data-ua="Якісні запчастини від перевірених постачальників" data-ru="Качественные запчасти от проверенных поставщиков">Якісні запчастини від перевірених постачальників</span>
+        </div>
+        <div class="strip__item">
+          <span class="strip__ico">✓</span>
+          <span data-ua="Чесні ціни без прихованих доплат" data-ru="Честные цены без скрытых доплат">Чесні ціни без прихованих доплат</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SERVICES ===================== -->
+    <section class="section" id="services">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow" data-ua="Що ми робимо" data-ru="Что мы делаем">Що ми робимо</p>
+          <h2 class="section__title" data-ua="Послуги майстерні" data-ru="Услуги мастерской">Послуги майстерні</h2>
+          <p class="section__intro" data-ua="Беремося за електросамокати, моноколеса й гіроскутери будь-якої складності — від дрібного ремонту до повного відновлення."
+             data-ru="Беремся за электросамокаты, моноколёса и гироскутеры любой сложности — от мелкого ремонта до полного восстановления.">
+            Беремося за електросамокати, моноколеса й гіроскутери будь-якої складності — від дрібного ремонту до повного відновлення.
+          </p>
+        </header>
+
+        <div class="cards">
+          <article class="card reveal">
+            <div class="card__ico">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10a2 2 0 012 2v6a2 2 0 01-2 2H7a2 2 0 01-2-2V9a2 2 0 012-2zm13 3h1a1 1 0 011 1v2a1 1 0 01-1 1h-1zM11 9l-2 3h2l-1 3 4-4h-2z"/></svg>
+            </div>
+            <h3 class="card__title" data-ua="Заміна акумулятора" data-ru="Замена аккумулятора">Заміна акумулятора</h3>
+            <p class="card__text" data-ua="Відновимо максимальну ємність і запас ходу вашого пристрою." data-ru="Восстановим максимальную ёмкость и запас хода вашего устройства.">Відновимо максимальну ємність і запас ходу вашого пристрою.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__ico">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h6l-1 8 9-12h-6z"/></svg>
+            </div>
+            <h3 class="card__title" data-ua="Ремонт електричної системи" data-ru="Ремонт электрической системы">Ремонт електричної системи</h3>
+            <p class="card__text" data-ua="Виправимо неполадки з проводкою, контролером та компонентами." data-ru="Исправим неполадки с проводкой, контроллером и компонентами.">Виправимо неполадки з проводкою, контролером та компонентами.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__ico">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8a4 4 0 100 8 4 4 0 000-8zm0 2.5a1.5 1.5 0 110 3 1.5 1.5 0 010-3zM12 2l1.6 2.6a8 8 0 011.9.8L18.5 4l1.5 1.5-1.4 3a8 8 0 01.8 1.9L22 12l-2.6 1.6a8 8 0 01-.8 1.9l1.4 3L18.5 20l-3-1.4a8 8 0 01-1.9.8L12 22l-1.6-2.6a8 8 0 01-1.9-.8l-3 1.4L4 18.5l1.4-3a8 8 0 01-.8-1.9L2 12l2.6-1.6a8 8 0 01.8-1.9L4 5.5 5.5 4l3 1.4a8 8 0 011.9-.8z"/></svg>
+            </div>
+            <h3 class="card__title" data-ua="Заміна двигуна" data-ru="Замена двигателя">Заміна двигуна</h3>
+            <p class="card__text" data-ua="Повернемо транспорту потужність і швидкість, що були з заводу." data-ru="Вернём транспорту мощность и скорость, что были с завода.">Повернемо транспорту потужність і швидкість, що були з заводу.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__ico">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 2.3a5 5 0 01-6 6L4 13l1.4 1.4-2.7 2.7a2 2 0 102.8 2.8l2.7-2.7L9.6 18l4.7-4.7a5 5 0 016-6l-3 3-2.6-.4-.4-2.6z"/></svg>
+            </div>
+            <h3 class="card__title" data-ua="Ремонт механічних деталей" data-ru="Ремонт механических деталей">Ремонт механічних деталей</h3>
+            <p class="card__text" data-ua="Замінимо зношені або зламані деталі — пристрій буде як новий." data-ru="Заменим изношенные или сломанные детали — устройство будет как новое.">Замінимо зношені або зламані деталі — пристрій буде як новий.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__ico">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 3a8 8 0 105.3 14l3.7 3.7 1.4-1.4-3.7-3.7A8 8 0 0011 3zm0 2a6 6 0 110 12 6 6 0 010-12zm-1 2v3H7v2h3v3h2v-3h3v-2h-3V7z"/></svg>
+            </div>
+            <h3 class="card__title" data-ua="Діагностика та профілактика" data-ru="Диагностика и профилактика">Діагностика та профілактика</h3>
+            <p class="card__text" data-ua="Перевіримо функціональність і усунемо проблеми на ранньому етапі." data-ru="Проверим функциональность и устраним проблемы на раннем этапе.">Перевіримо функціональність і усунемо проблеми на ранньому етапі.</p>
+          </article>
+
+          <article class="card card--cta reveal">
+            <h3 class="card__title" data-ua="Не знаєте причину поломки?" data-ru="Не знаете причину поломки?">Не знаєте причину поломки?</h3>
+            <p class="card__text" data-ua="Привозьте транспорт — діагностика безкоштовна, а ціну назвемо одразу." data-ru="Привозите транспорт — диагностика бесплатная, а цену назовём сразу.">Привозьте транспорт — діагностика безкоштовна, а ціну назвемо одразу.</p>
+            <a class="btn btn--primary card__btn" href="#contacts">
+              <span data-ua="Звʼязатися з нами" data-ru="Связаться с нами">Звʼязатися з нами</span>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== WHY US ===================== -->
+    <section class="section section--alt" id="why">
+      <div class="container why__grid">
+        <header class="section__head section__head--left reveal">
+          <p class="eyebrow" data-ua="Чому обирають нас" data-ru="Почему выбирают нас">Чому обирають нас</p>
+          <h2 class="section__title" data-ua="Надійна рука для вашого транспорту" data-ru="Надёжная рука для вашего транспорта">Надійна рука для вашого транспорту</h2>
+          <p class="section__intro" data-ua="Ми зосереджені на якості робіт і на тому, щоб ви поїхали додому із справним транспортом."
+             data-ru="Мы сосредоточены на качестве работ и на том, чтобы вы уехали домой на исправном транспорте.">
+            Ми зосереджені на якості робіт і на тому, щоб ви поїхали додому із справним транспортом.
+          </p>
+        </header>
+
+        <ul class="why__list">
+          <li class="why__item reveal">
+            <span class="why__check" aria-hidden="true">✓</span>
+            <span data-ua="Професійна команда висококваліфікованих техніків" data-ru="Профессиональная команда высококвалифицированных техников">Професійна команда висококваліфікованих техніків</span>
+          </li>
+          <li class="why__item reveal">
+            <span class="why__check" aria-hidden="true">✓</span>
+            <span data-ua="Якісні запчастини від перевірених постачальників" data-ru="Качественные запчасти от проверенных поставщиков">Якісні запчастини від перевірених постачальників</span>
+          </li>
+          <li class="why__item reveal">
+            <span class="why__check" aria-hidden="true">✓</span>
+            <span data-ua="Чесні ціни без прихованих доплат" data-ru="Честные цены без скрытых доплат">Чесні ціни без прихованих доплат</span>
+          </li>
+          <li class="why__item reveal">
+            <span class="why__check" aria-hidden="true">✓</span>
+            <span data-ua="Безкоштовна діагностика та консультація" data-ru="Бесплатная диагностика и консультация">Безкоштовна діагностика та консультація</span>
+          </li>
+          <li class="why__item reveal">
+            <span class="why__check" aria-hidden="true">✓</span>
+            <span data-ua="Гарантія якості на всі виконані роботи" data-ru="Гарантия качества на все выполненные работы">Гарантія якості на всі виконані роботи</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== ABOUT ===================== -->
+    <section class="section" id="about">
+      <div class="container about">
+        <div class="about__art reveal" aria-hidden="true">
+          <svg class="emblem emblem--sm" viewBox="0 0 320 320">
+            <g class="emblem__ring">
+              <circle cx="160" cy="160" r="138" fill="none" stroke="var(--teal)" stroke-width="4"
+                      stroke-dasharray="150 46" stroke-linecap="round"/>
+            </g>
+            <circle cx="160" cy="160" r="96" fill="rgba(232,114,7,.06)" stroke="var(--orange)" stroke-width="7"/>
+            <text x="160" y="162" class="emblem__mono">УМ</text>
+          </svg>
+        </div>
+        <div class="about__copy reveal">
+          <p class="eyebrow" data-ua="Про майстерню" data-ru="О мастерской">Про майстерню</p>
+          <h2 class="section__title" data-ua="Чому варто довіритися нам" data-ru="Почему стоит доверить нам">Чому варто довіритися нам</h2>
+          <p data-ua="Ми — фахівці з ремонту електросамокатів, моноколіс і гіроскутерів. За роки роботи накопичили цінний досвід і відпрацювали ефективні методи відновлення транспорту."
+             data-ru="Мы — специалисты по ремонту электросамокатов, моноколёс и гироскутеров. За годы работы накопили ценный опыт и отработали эффективные методы восстановления транспорта.">
+            Ми — фахівці з ремонту електросамокатів, моноколіс і гіроскутерів. За роки роботи накопичили цінний досвід і відпрацювали ефективні методи відновлення транспорту.
+          </p>
+          <p data-ua="Головне для нас — якість виконаних робіт і задоволення клієнтів. Пропонуємо оптимальні та надійні рішення для вашого пристрою, а ціни тримаємо прозорими — без непередбачених доплат і прихованих витрат."
+             data-ru="Главное для нас — качество выполненных работ и удовлетворённость клиентов. Предлагаем оптимальные и надёжные решения для вашего устройства, а цены держим прозрачными — без непредвиденных доплат и скрытых затрат.">
+            Головне для нас — якість виконаних робіт і задоволення клієнтів. Пропонуємо оптимальні та надійні рішення для вашого пристрою, а ціни тримаємо прозорими — без непередбачених доплат і прихованих витрат.
+          </p>
+          <p class="about__kicker" data-ua="Не відкладайте ремонт на потім — наша команда готова допомогти вже сьогодні." data-ru="Не откладывайте ремонт на потом — наша команда готова помочь уже сегодня.">
+            Не відкладайте ремонт на потім — наша команда готова допомогти вже сьогодні.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACTS ===================== -->
+    <section class="section section--alt" id="contacts">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow" data-ua="Контакти" data-ru="Контакты">Контакти</p>
+          <h2 class="section__title" data-ua="Зробіть правильний вибір" data-ru="Сделайте правильный выбор">Зробіть правильний вибір</h2>
+          <p class="section__intro" data-ua="Зателефонуйте або напишіть у месенджер — порадимо й одразу запишемо на діагностику."
+             data-ru="Позвоните или напишите в мессенджер — посоветуем и сразу запишем на диагностику.">
+            Зателефонуйте або напишіть у месенджер — порадимо й одразу запишемо на діагностику.
+          </p>
+        </header>
+
+        <div class="contacts">
+          <div class="contacts__info reveal">
+            <a class="ccard" href="tel:+380971122112">
+              <span class="ccard__ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a14 14 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11 11 0 003.4.55 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11 11 0 00.55 3.4 1 1 0 01-.25 1z"/></svg></span>
+              <span class="ccard__body">
+                <span class="ccard__label" data-ua="Телефон" data-ru="Телефон">Телефон</span>
+                <span class="ccard__value">(097) 11-22-112</span>
+                <span class="ccard__value">(095) 11-22-112</span>
+              </span>
+            </a>
+
+            <a class="ccard" href="mailto:um0971122112@gmail.com">
+              <span class="ccard__ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16a1 1 0 011 1v12a1 1 0 01-1 1H4a1 1 0 01-1-1V6a1 1 0 011-1zm1.2 2 6.8 5 6.8-5z"/></svg></span>
+              <span class="ccard__body">
+                <span class="ccard__label" data-ua="Пошта" data-ru="Почта">Пошта</span>
+                <span class="ccard__value">um0971122112@gmail.com</span>
+                <span class="ccard__value">um0971122112@ukr.net</span>
+              </span>
+            </a>
+
+            <div class="ccard ccard--static">
+              <span class="ccard__ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 017 7c0 5-7 13-7 13S5 14 5 9a7 7 0 017-7zm0 4.5A2.5 2.5 0 1012 11.5 2.5 2.5 0 0012 6.5z"/></svg></span>
+              <span class="ccard__body">
+                <span class="ccard__label" data-ua="Адреса" data-ru="Адрес">Адреса</span>
+                <span class="ccard__value" data-ua="м. Дніпро, Центр" data-ru="г. Днепр, Центр">м. Дніпро, Центр</span>
+                <span class="ccard__value" data-ua="вул. Королеви Єлізавети II, буд. 12 (був. Глінки, 12)" data-ru="ул. Королевы Елизаветы II, д. 12 (быв. Глинки, 12)">вул. Королеви Єлізавети II, буд. 12 (був. Глінки, 12)</span>
+              </span>
+            </div>
+
+            <div class="messengers">
+              <a class="msg msg--viber" href="viber://chat?number=%2B380971122112" aria-label="Viber">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.9 2 3 5.3 3 10c0 2.3.9 4.3 2.5 5.7-.1 1.3-.6 2.7-1.3 3.6-.2.3 0 .7.4.6 1.9-.4 3.3-1.1 4.2-1.7.7.1 1.5.2 2.2.2 5.1 0 9-3.3 9-8s-3.9-7.4-9-7.4zm0 1.6c4.2 0 7.4 2.6 7.4 5.8s-3.2 5.8-7.4 5.8c-.7 0-1.4-.1-2.1-.2l-.5-.1-.4.3c-.5.4-1.3.8-2.1 1.1.3-.6.5-1.3.6-2l.1-.7-.5-.5C5.4 12.9 4.6 11.5 4.6 10c0-3.2 3.2-6.4 7.4-6.4zM9 7c-.3 0-.6.2-.7.5-.2.6 0 1.6.8 2.7s1.8 1.8 2.4 2c.4.1.9 0 1.1-.4.1-.2 0-.5-.2-.6l-.8-.5c-.2-.1-.4 0-.5.1l-.2.2c-.5-.2-1.1-.8-1.4-1.4l.2-.2c.1-.1.2-.3.1-.5l-.4-.9C9.5 7.1 9.3 7 9 7z"/></svg>
+                Viber
+              </a>
+              <a class="msg msg--tg" href="https://t.me/+380971122112" target="_blank" rel="noopener" aria-label="Telegram">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.9 4.3 2.9 11.6c-1 .4-1 1.7.1 2l4.7 1.5 1.8 5.6c.3.8 1.2.9 1.7.3l2.6-2.6 4.8 3.5c.7.5 1.6.1 1.8-.7L23.8 5.6c.2-1-.8-1.7-1.9-1.3zM9.7 14.4l8.4-5.2c.2-.1.4.1.2.3l-6.9 6.3-.3 3z"/></svg>
+                Telegram
+              </a>
+              <a class="msg msg--wa" href="https://wa.me/380971122112" target="_blank" rel="noopener" aria-label="WhatsApp">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15l-1.3 4.7 4.8-1.3A10 10 0 1012 2zm0 1.8a8.2 8.2 0 11-4.2 15.2l-.3-.2-2.8.7.8-2.7-.2-.3A8.2 8.2 0 0112 3.8zM8.5 7c-.2 0-.5.1-.7.4-.3.3-.9.9-.9 2.1s.9 2.5 1 2.6c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.2.6.5 0 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.7-.4-1.3-.6c-.2-.1-.4-.1-.5.1l-.6.8c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2.1-1.3-.8-.7-1.3-1.5-1.4-1.8-.1-.2 0-.3.1-.4l.4-.5c.1-.2.2-.3.3-.5 0-.2 0-.3 0-.5l-.7-1.6c-.2-.4-.3-.4-.5-.4z"/></svg>
+                WhatsApp
+              </a>
+            </div>
+          </div>
+
+          <div class="contacts__map reveal">
+            <iframe
+              title="Карта — Універсальна Майстерня, Дніпро"
+              src="https://www.google.com/maps?q=%D0%94%D0%BD%D1%96%D0%BF%D1%80%D0%BE%2C%20%D0%B2%D1%83%D0%BB.%20%D0%9A%D0%BE%D1%80%D0%BE%D0%BB%D0%B5%D0%B2%D0%B8%20%D0%84%D0%BB%D1%96%D0%B7%D0%B0%D0%B2%D0%B5%D1%82%D0%B8%20II%2C%2012&z=16&output=embed"
+              loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a class="brand brand--footer" href="#top">
+        <svg class="brand__mark" viewBox="0 0 100 100" aria-hidden="true">
+          <circle cx="50" cy="50" r="44" fill="none" stroke="var(--teal)" stroke-width="3"
+                  stroke-dasharray="46 18" stroke-linecap="round" transform="rotate(-12 50 50)"/>
+          <circle cx="50" cy="50" r="31" fill="none" stroke="var(--orange)" stroke-width="4"/>
+          <text x="50" y="50" class="brand__mono">УМ</text>
+        </svg>
+        <span class="brand__text">
+          <span class="brand__name">Універсальна</span>
+          <span class="brand__sub">Майстерня</span>
+        </span>
+      </a>
+      <p class="footer__note" data-ua="Ремонт електросамокатів, моноколіс та гіроскутерів · Дніпро" data-ru="Ремонт электросамокатов, моноколёс и гироскутеров · Днепр">
+        Ремонт електросамокатів, моноколіс та гіроскутерів · Дніпро
+      </p>
+      <p class="footer__copy">© <span id="year">2026</span> Універсальна Майстерня</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
